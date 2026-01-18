@@ -14,3 +14,10 @@ Simple gaming website using HTML &amp; CSS
 
 </body>
 </html>
+
+body {
+    background-color: #0a1aff;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
